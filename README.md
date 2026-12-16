@@ -3,6 +3,8 @@
 > Python 程序设计课程大作业 · 用纯 NumPy 完成真实 OpenCLIP ViT-B/32 的图像塔和文本塔前向推理，并实现“文字找图片”与“图片找 caption”的双向检索。
 >
 > 仓库地址：https://github.com/baiya12/openclip-numpy
+>
+> 模型权重：[GitHub Release · v1.0](https://github.com/baiya12/openclip-numpy/releases/tag/v1.0)
 
 ![双塔结构与双向检索](docs/figs/architecture.png)
 
@@ -87,13 +89,19 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-### 2. 放置模型权重
+### 2. 下载模型权重
 
-把课程资料中的 `openclip.npz` 复制到本仓库根目录，使其与 `test.py` 同级：
+权重已作为 GitHub Release 资产发布，不需要通过普通 git 拉取 613 MB 的大文件。推荐运行仓库内的下载脚本：
+
+```powershell
+python download_weights.py
+```
+
+脚本会从 [v1.0 Release](https://github.com/baiya12/openclip-numpy/releases/tag/v1.0) 下载 `openclip.npz` 到仓库根目录，下载完成后校验文件大小和 SHA-256。也可以手动下载后放到与 `test.py` 同级的根目录：
 
 ```text
 openclip-numpy/
-├── openclip.npz     ← 需要单独获取，约 613 MB
+├── openclip.npz     ← 来自 v1.0 Release，约 613 MB
 ├── test.py
 └── ...
 ```
@@ -104,11 +112,11 @@ openclip-numpy/
 462e438871d75a33e1d98ad7c02101d1e6b31476214167fc79747f4030a964bd
 ```
 
-**为什么仓库里没有权重？** `openclip.npz` 为 613,030,292 字节，超过 GitHub 单文件 100 MB 的硬上限。它属于课程提供的模型文件，不应通过普通 git 提交。可选做法：
+**为什么权重不放在普通的 git 提交里？** `openclip.npz` 为 613,030,292 字节，超过 GitHub 单文件 100 MB 的硬上限，因此改用 Release 资产分发。`.gitignore` 已忽略 `/openclip.npz`，避免误提交：
 
-- 本地运行时只需按上面方式放置，`.gitignore` 已忽略 `/openclip.npz`；
-- 或者上传到 GitHub Release / 网盘，在 README 中补充下载地址；
-- 或者使用 Git LFS 单独管理该文件（需要自己的 GitHub 账号与 LFS 配额）。
+- 运行 `python download_weights.py` 自动下载并校验；
+- 或者从 [v1.0 Release](https://github.com/baiya12/openclip-numpy/releases/tag/v1.0) 手动下载 `openclip.npz`；
+- Release 同时提供 `openclip.npz.sha256`，仓库根目录也保存了同一份校验值。
 
 ### 3. 运行
 
@@ -144,6 +152,8 @@ python test.py --text "a panda relaxing at the Chengdu Research Base" --output r
 .
 ├── README.md
 ├── requirements.txt
+├── download_weights.py      # 从 GitHub Release 下载权重并校验 SHA-256
+├── openclip.npz.sha256      # 权重校验值
 ├── clip.py                  # 加载权重、相似度、对称 CLIP loss、排序
 ├── image_encoder.py         # LayerNorm、MHA、TransformerBlock、ViT 图像塔
 ├── text_encoder.py          # 文本塔、EOT 池化
