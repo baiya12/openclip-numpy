@@ -1,0 +1,19 @@
+{
+  "image_max_abs": 4.544854164123535e-07,
+  "text_max_abs": 2.3096799850463867e-07,
+  "shapes": {
+    "image_embeddings": [
+      10,
+      512
+    ],
+    "text_embeddings": [
+      10,
+      512
+    ],
+    "tokens": [
+      10,
+      77
+    ]
+  },
+  "loss": 1.2921942248535493e-05
+}

@@ -1,0 +1,17 @@
+# Large course-provided model file: 613 MB, above GitHub's 100 MB limit.
+# Put it in the repository root for local runs; do not commit it via normal git.
+/openclip.npz
+
+# Large source dataset used only by the optional full-gallery mode.
+/data.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Retrieval exports and local experiments
+/results_run/
+/export/

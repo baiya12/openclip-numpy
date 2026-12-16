@@ -1,0 +1,152 @@
+[
+  {
+    "case": "T2I-01",
+    "direction": "text_to_image",
+    "query": "Naomi Watts at home with “Swing,” a 2011 work in graphite and ink on paper by Alison Simmons, left, and “Tumbling Boy” by Scott Avett. For Naomi Watts, Art Is Like a Tattoo. She Explains How.",
+    "result": "For Naomi Watts, Art Is Like a Tattoo. She Explains How.",
+    "score": 0.7769,
+    "top5": [
+      0,
+      9,
+      3,
+      8,
+      2
+    ],
+    "top1_id": "n24_01dd13ff-83c5-58ce-a321-018c6ae986e5"
+  },
+  {
+    "case": "T2I-02",
+    "direction": "text_to_image",
+    "query": "At Island Pops, soursop and rum raisin ice creams are served beneath a sorbet of sorrel, the flowers steeped with cinnamon and cloves — a memory of a Caribbean Christmas. Celebrating America, Scoop by Frosty Scoop",
+    "result": "Celebrating America, Scoop by Frosty Scoop",
+    "score": 0.7938,
+    "top5": [
+      1,
+      6,
+      3,
+      7,
+      2
+    ],
+    "top1_id": "n24_0001e992-dc11-5150-88f8-950f63d314c1"
+  },
+  {
+    "case": "T2I-03",
+    "direction": "text_to_image",
+    "query": "Mary Todd Lincoln, around 1863. Was Mary Todd Lincoln Driven 'Mad' by a Vitamin Deficiency?",
+    "result": "Was Mary Todd Lincoln Driven 'Mad' by a Vitamin Deficiency?",
+    "score": 0.7799,
+    "top5": [
+      2,
+      0,
+      9,
+      6,
+      8
+    ],
+    "top1_id": "n24_00bce0e8-553b-5136-ac37-6ee9b80a5d11"
+  },
+  {
+    "case": "T2I-04",
+    "direction": "text_to_image",
+    "query": "Hatch, a modern maternity shop on Bleecker Street. Millennial Moms-to-Be Don't Hide the Bump",
+    "result": "Millennial Moms-to-Be Don't Hide the Bump",
+    "score": 0.7432,
+    "top5": [
+      3,
+      0,
+      5,
+      6,
+      1
+    ],
+    "top1_id": "n24_004e0475-5158-5a31-b045-b22dd52f5fbd"
+  },
+  {
+    "case": "T2I-05",
+    "direction": "text_to_image",
+    "query": "Migratory dunlins flying over a field flooded as part of the Nature Conservancy’s BirdReturns program. Using the Airbnb Model to Protect the Environment",
+    "result": "Using the Airbnb Model to Protect the Environment",
+    "score": 0.7797,
+    "top5": [
+      4,
+      8,
+      9,
+      0,
+      6
+    ],
+    "top1_id": "n24_0765c4df-9090-5263-89d6-609b7c035f9d"
+  },
+  {
+    "case": "I2T-01",
+    "direction": "image_to_text",
+    "query": "images/n24_0008f3ae-3f53-53e7-8439-163c0024c186.jpg",
+    "result": "The Athletic Lays Off 8 Percent of Staff — Alex Mather, left, and Adam Hansmann, co-founders of the subscription-based sports news website, The Athletic, pose for a portrait in their headquarters in San Francisco in 2017.",
+    "score": 0.7936,
+    "top5": [
+      5,
+      3,
+      0,
+      8,
+      9
+    ],
+    "top1_id": "n24_0008f3ae-3f53-53e7-8439-163c0024c186"
+  },
+  {
+    "case": "I2T-02",
+    "direction": "image_to_text",
+    "query": "images/n24_013f8125-c120-525a-89c1-e12d6ae07bc6.jpg",
+    "result": "Weekend Auto Calendar: Pebble, Pebble Everywhere — According to RM Auctions' presale estimate, this 1948 Tucker 48 could sell for as much as $1.6 million.",
+    "score": 0.7899,
+    "top5": [
+      6,
+      1,
+      7,
+      2,
+      5
+    ],
+    "top1_id": "n24_013f8125-c120-525a-89c1-e12d6ae07bc6"
+  },
+  {
+    "case": "I2T-03",
+    "direction": "image_to_text",
+    "query": "images/n24_017ea726-ccc3-5ace-840d-11dac408bbea.jpg",
+    "result": "In Chengdu, Finding Peace in Parks and Heat in Cuisine — A panda relaxing at the Chengdu Research Base of Giant Panda Breeding.",
+    "score": 0.8119,
+    "top5": [
+      7,
+      1,
+      9,
+      0,
+      8
+    ],
+    "top1_id": "n24_017ea726-ccc3-5ace-840d-11dac408bbea"
+  },
+  {
+    "case": "I2T-04",
+    "direction": "image_to_text",
+    "query": "images/n24_020d509f-5f3d-5715-8d16-acafa9d4a034.jpg",
+    "result": "Met Museum Plans Michelangelo Exhibition — \"Archers Shooting at a Herm\" is one of the 150 drawings by Michelangelo that will be on display this fall at the Metropolitan Museum of Art.",
+    "score": 0.7778,
+    "top5": [
+      8,
+      9,
+      0,
+      4,
+      2
+    ],
+    "top1_id": "n24_020d509f-5f3d-5715-8d16-acafa9d4a034"
+  },
+  {
+    "case": "I2T-05",
+    "direction": "image_to_text",
+    "query": "images/n24_03abf0c4-9202-55fc-abf2-2e2f3427b322.jpg",
+    "result": "Preserving the Past for Museum Visitors of the Future — A still from a video shows Lydia Vagts, a painting conservator at the Museum of Fine Arts, Boston, with “Houses at Auvers” by van Gogh.",
+    "score": 0.7751,
+    "top5": [
+      9,
+      8,
+      0,
+      7,
+      4
+    ],
+    "top1_id": "n24_03abf0c4-9202-55fc-abf2-2e2f3427b322"
+  }
+]
