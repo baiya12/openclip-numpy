@@ -167,6 +167,7 @@ python test.py --text "a panda relaxing at the Chengdu Research Base" --output r
 │   ├── report.pdf           # 实验报告 PDF（10 页，含封面与批阅页）
 │   ├── report.tex           # LaTeX/XeLaTeX 源文件
 │   ├── STUDY_GUIDE.md       # 逐步讲解与汇报提纲
+│   ├── ORAL_REPORT.md       # 4 分钟口头报告讲稿、关键代码追问与 Q&A
 │   └── figs/                # 架构图、检索示意图
 └── results/                 # 本次运行输出、误差与逐样例结果
 ```
