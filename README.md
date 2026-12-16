@@ -7,6 +7,8 @@
 > 模型权重：[GitHub Release · v1.0](https://github.com/baiya12/openclip-numpy/releases/tag/v1.0)
 >
 > 实验报告：[PDF](docs/report.pdf) · [LaTeX 源文件](docs/report.tex)
+>
+> 口头汇报：[PPT](docs/FinalProject_OpenCLIP_汇报_任惠庆.pptx) · [PDF 预览](docs/FinalProject_OpenCLIP_汇报_任惠庆.pdf)
 
 ![双塔结构与双向检索](docs/figs/architecture.png)
 
@@ -166,6 +168,8 @@ python test.py --text "a panda relaxing at the Chengdu Research Base" --output r
 ├── docs/
 │   ├── report.pdf           # 实验报告 PDF（10 页，含封面与批阅页）
 │   ├── report.tex           # LaTeX/XeLaTeX 源文件
+│   ├── FinalProject_OpenCLIP_汇报_任惠庆.pptx  # 口头汇报 PPT（7 页，含讲稿备注）
+│   ├── FinalProject_OpenCLIP_汇报_任惠庆.pdf   # PPT 的 PDF 预览
 │   ├── STUDY_GUIDE.md       # 逐步讲解与汇报提纲
 │   ├── ORAL_REPORT.md       # 4 分钟口头报告讲稿、关键代码追问与 Q&A
 │   └── figs/                # 架构图、检索示意图
