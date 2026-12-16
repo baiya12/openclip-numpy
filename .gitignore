@@ -15,3 +15,10 @@ venv/
 # Retrieval exports and local experiments
 /results_run/
 /export/
+
+# LaTeX build intermediates
+docs/*.aux
+docs/*.log
+docs/*.out
+docs/*.toc
+docs/*.synctex.gz

@@ -5,6 +5,8 @@
 > 仓库地址：https://github.com/baiya12/openclip-numpy
 >
 > 模型权重：[GitHub Release · v1.0](https://github.com/baiya12/openclip-numpy/releases/tag/v1.0)
+>
+> 实验报告：[PDF](docs/report.pdf) · [LaTeX 源文件](docs/report.tex)
 
 ![双塔结构与双向检索](docs/figs/architecture.png)
 
@@ -162,6 +164,8 @@ python test.py --text "a panda relaxing at the Chengdu Research Base" --output r
 ├── test.py                  # 检查、检索、交互入口（课程提供）
 ├── demo_data/               # 10 张示例图片、文本、cases.json、教师参考向量
 ├── docs/
+│   ├── report.pdf           # 实验报告 PDF（10 页，含封面与批阅页）
+│   ├── report.tex           # LaTeX/XeLaTeX 源文件
 │   ├── STUDY_GUIDE.md       # 逐步讲解与汇报提纲
 │   └── figs/                # 架构图、检索示意图
 └── results/                 # 本次运行输出、误差与逐样例结果
