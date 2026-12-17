@@ -55,8 +55,8 @@ The Athletic Lays Off 8 Percent of Staff
 
 - 终端窗口：交互模式，字体调大。
 - VS Code / 编辑器：`image_encoder.py`、`text_encoder.py`、`clip.py`。
-- 备用：`docs/report.pdf` 第 7 页有检索示例图；`results/check_output.txt` 有 10/10 的检查输出。
-- 如果现场不能运行，直接展示报告中的检索图和检查结果，不要把时间耗在环境排查上。
+- 备用：`docs/figs/retrieval_demo.png` 有检索示例图；`results/check_output.txt` 有 10/10 的检查输出。
+- 如果现场不能运行，直接展示检索图和检查结果，不要把时间耗在环境排查上。
 
 ### 1.3 不要做的三件事
 
