@@ -11,8 +11,6 @@
 > 口头汇报：[PPT](docs/FinalProject_OpenCLIP_汇报_任惠庆.pptx) · [PDF 预览](docs/FinalProject_OpenCLIP_汇报_任惠庆.pdf)
 >
 > 逐行注释版：[annotated/README.md](annotated/README.md)
->
-> 零基础带读：[beginner/README.md](beginner/README.md) · [基础语法对照](beginner/BASIC_TRANSLATION.md) · [老师提问速答](beginner/TEACHER_QA.md)
 
 ![双塔结构与双向检索](docs/figs/architecture.png)
 
@@ -170,7 +168,6 @@ python test.py --text "a panda relaxing at the Chengdu Research Base" --output r
 ├── test.py                  # 检查、检索、交互入口（课程提供）
 ├── demo_data/               # 10 张示例图片、文本、cases.json、教师参考向量
 ├── annotated/               # 单独的逐行注释学习副本（不影响正式代码）
-├── beginner/                # 给 Python 初学者的语法桥、代码带读与老师问答
 ├── docs/
 │   ├── report.pdf           # 实验报告 PDF（10 页，含封面与批阅页）
 │   ├── report.tex           # LaTeX/XeLaTeX 源文件
